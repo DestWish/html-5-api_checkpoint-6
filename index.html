@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AJAX, Fetch, WebSockets, SSE</title>
+<style>
+  body { font-family: Arial; }
+  .section { margin-bottom: 30px; }
+  #userList, #postList, #chatMessages, #sseMessages { border: 1px solid #ccc; padding: 10px; max-height: 200px; overflow-y: auto; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<h2>Fetch API / Fake API</h2>
+<div class="section">
+  <select id="dataSelect">
+    <option value="users">Пользователи</option>
+    <option value="posts">Посты</option>
+  </select>
+  <button onclick="loadData()">Загрузить данные</button>
+  <div id="userList"></div>
+  <div id="postList"></div>
+</div>
+
+<h2>WebSocket чат</h2>
+<div class="section">
+  <div id="chatMessages"></div>
+  <input id="chatInput" placeholder="Введите сообщение">
+  <button onclick="sendMessage()">Отправить</button>
+</div>
+
+<h2>Server-Sent Events</h2>
+<div class="section">
+  <div id="sseMessages"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
